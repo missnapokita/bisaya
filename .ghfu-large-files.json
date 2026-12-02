@@ -1218,6 +1218,13 @@
       "asset_id": 820824668,
       "asset_name": "caa02020-mx5pgevx-1-bbqlf-yss-collector.zip",
       "updated_at": "2026-12-02T05:48:48.302Z"
+    },
+    "sauce/file/2026/december/collector/wan collector.zip": {
+      "url": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/bb3d17ff-mx5pgscm-1-3077i-wan-collector.zip",
+      "size": 43679996,
+      "asset_id": 820825340,
+      "asset_name": "bb3d17ff-mx5pgscm-1-3077i-wan-collector.zip",
+      "updated_at": "2026-12-02T05:49:02.442Z"
     }
   }
 }
