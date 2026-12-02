@@ -889,6 +889,13 @@
       "asset_id": 820778898,
       "asset_name": "323461af-mx5ovs8g-1-ifuph-aurora-collector.zip",
       "updated_at": "2026-12-02T05:32:46.638Z"
+    },
+    "sauce/file/2026/december/collector/badang collector.zip": {
+      "url": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/ff199942-mx5own3k-1-6dggq-badang-collector.zip",
+      "size": 72356049,
+      "asset_id": 820780681,
+      "asset_name": "ff199942-mx5own3k-1-6dggq-badang-collector.zip",
+      "updated_at": "2026-12-02T05:33:27.700Z"
     }
   }
 }
