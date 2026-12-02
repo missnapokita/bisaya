@@ -1141,6 +1141,13 @@
       "asset_id": 820815805,
       "asset_name": "1bcb0c25-mx5pc9mp-1-lkdzf-popol-collector.zip",
       "updated_at": "2026-12-02T05:45:33.638Z"
+    },
+    "sauce/file/2026/december/collector/ruby collector.zip": {
+      "url": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/30122143-mx5pcmfl-1-bdz7w-ruby-collector.zip",
+      "size": 51884275,
+      "asset_id": 820816439,
+      "asset_name": "30122143-mx5pcmfl-1-bdz7w-ruby-collector.zip",
+      "updated_at": "2026-12-02T05:45:51.347Z"
     }
   }
 }
