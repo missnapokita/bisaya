@@ -994,6 +994,13 @@
       "asset_id": 820794680,
       "asset_name": "30e32274-mx5p2exu-1-1d7j5-gus-collector.zip",
       "updated_at": "2026-12-02T05:37:54.656Z"
+    },
+    "sauce/file/2026/december/collector/hanabi collector.zip": {
+      "url": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/dbd6f568-mx5p3757-1-5v98u-hanabi-collector.zip",
+      "size": 50211609,
+      "asset_id": 820796811,
+      "asset_name": "dbd6f568-mx5p3757-1-5v98u-hanabi-collector.zip",
+      "updated_at": "2026-12-02T05:38:29.698Z"
     }
   }
 }
